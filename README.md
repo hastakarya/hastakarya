@@ -1,4 +1,4 @@
-### Hi, I'm Adi
+### Hi, I'm HK
 
 Frontend engineer working in Vue and TypeScript. Outside work I build small desktop tools with
 Rust, Tauri and Swift, mostly to fix problems I hit while debugging and testing apps.
